@@ -1,0 +1,17 @@
+# Claude 로컬 설정 (공개하지 않음)
+.claude/
+CLAUDE.local.md
+.DS_Store
+# 비밀 정보가 들어가기 쉬운 파일
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*
+node_modules/
+__pycache__/
